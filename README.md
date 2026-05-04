@@ -5,7 +5,7 @@
 #### 🔥 Core Skills
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,go,redis,postgres,linux,docker,git,github,vscode)](https://skillicons.dev)
 
-#### 🛠 Learning
+#### 🐣 Want
 [![My Skills](https://skillicons.dev/icons?i=aws,githubactions,terraform)](https://skillicons.dev)
 
 <!--
