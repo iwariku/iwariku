@@ -3,10 +3,10 @@
 ### ⚡ Tech Stack ⚡
 
 #### 🔥 Core Skills
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,go,redis,postgres,linux,docker,git,github,vscode,aws)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,go,redis,postgres,linux,docker,git,github,vscode,aws,githubactions)](https://skillicons.dev)
 
 #### 🐣 Want
-[![My Skills](https://skillicons.dev/icons?i=githubactions,terraform)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=terraform)](https://skillicons.dev)
 
 <!--
 **rai-code11/rai-code11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
